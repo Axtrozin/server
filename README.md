@@ -1,0 +1,2 @@
+# server
+project zomboid server
